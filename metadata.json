@@ -1,0 +1,6 @@
+{
+  "name": "Fuel Express",
+  "description": "Global fuel delivery and online petroleum ordering platform connecting customers, licensed suppliers, drivers, corporate fleets, and administrators.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
